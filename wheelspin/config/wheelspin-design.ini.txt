@@ -1,0 +1,274 @@
+#Copyright eLearning Brothers LLC 2012 All Rights Reserved
+[------------General Game Style/Design Information-------------]
+#Use this design.ini file to change visual elements of the game.
+#(I.e. logos, backgrounds, button styles, game elements, etc.)
+
+#Using colors
+#You can use HTML colors names or HEX codes.
+#Here is a link that has a lot of html colors that you can use: http://en.wikipedia.org/wiki/HTML_color_names#HTML_color_names
+#If you want to use a HEX code for colors then make sure you put a "#" in front of it. You don't need the "#" when using html color names.
+
+#Images and sounds that are specific to the game are found in the config/images and config/sounds folders in the game files.
+
+#IMPORTANT - Don't change any line that has something=@something.
+
+[-----------------------Page Background-----------------------]
+#You can change the page design that is outside of the game.
+#Uncomment the next line to use an image as the page background. (Place the file in the config/images folder.
+#body_texture=YourFile
+#Uncomment the next line to use a color in the page background. (Don't forget to comment out the line above also.)
+body_color=#F8F8FF
+
+[---------------------------Game Fonts-------------------------]
+font=@Game font
+#Usage:  "font_fontFamily= font url". Example: font_testName=test.woff,test.ttf. Then add font with fontFamily to the game element. Example: game_fontFamily=test Name
+
+[-----------------------Game Background-----------------------]
+game=@Game container
+#The default background file in the game is a partially transparent .png. This allows you to overlay a color.
+#You can use a custom image(s) for the game background.
+#Copy the file into the config/images folder and then change the file name on the game_background_image line of code. To stack images just list them in order, comma-separated.
+game_background_image=eli_bg.png
+#You can change the game background color on the next line. You can also use left/right and top/bottom gradients.
+game_background_gradient_center=#07545E
+game_background_gradient_edge=#07545E
+
+[-----------------------Splash Page Logo-----------------------]
+logo1=@Splash Page Logo
+#You can upload any image that you'd like to use as a logo. Copy the file into the config/images folder and enter the information on the next lines.
+logo1_image=logo.png
+#Make sure the width and height match the logo file.
+logo1_width=600
+logo1_height=450
+#Use the next 2 lines to adjust the positioning of the logo.
+logo1_X=60
+logo1_Y=30
+
+[----------------------Introduction Page Logo-----------------------]
+logo2=@Instruction Page Logo
+logo2_image=logo2.png
+logo2_backgroundSize=contain
+logo2_width=551
+logo2_height=167
+logo2_X=90
+logo2_Y=325
+
+#Game specific fix to make logo over text
+logo2_style=z-index:10;
+
+[-----------------------Results Screen Logo-------------------------]
+logo3=@Results Logo
+logo3_image=logo3.png
+logo3_backgroundSize=contain
+logo3_width=200
+logo3_height=47
+logo3_X=255
+logo3_Y=5
+
+[----------Game Description Panel on Introduction Page--------------]
+description_panel=@Game Description panel
+description_panel_background_color=transparent
+description_panel_background_image=board_big.png
+description_panel_border=none
+description_panel_width=611
+description_panel_shadow=false
+description_panel_height=285
+description_panel_padding=6
+description_panel_Y=85
+description_panel_X=55
+
+
+[------------------------Scoreboard box-----------------------------]
+scoreboard_box=@Box for top menu 
+scoreboard_box_background_image=topmenu.png
+scoreboard_box_width=720
+scoreboard_box_height=60
+scoreboard_box_X=0
+scoreboard_box_Y=0
+scoreboard_box_padding=5
+
+[--------------------------Score box--------------------------------]
+score_box=@Box for showing scores
+score_box_text_color=#fc0
+score_box_padding=0
+score_box_width=90
+score_box_height=49
+score_box_X=615
+score_box_Y=9
+
+[-------------Game Results Description panel on last page-----------]
+result_panel=@Game Results Description panel
+result_panel_width=600
+result_panel_height=270
+result_panel_background_color=#ffffff
+result_panel_shadow=false
+result_panel_padding=0
+result_panel_X=60
+result_panel_Y=70
+
+[-----------------------------Wheelspin-----------------------------]
+wheelspin=@wheelspin
+wheelspin_width=470
+wheelspin_height=470
+wheelspin_background_image=wheelspin.png
+wheelspin_X=110
+wheelspin_Y=50
+
+
+[-------Progress Bar that shows number of answered questions---------]
+progressbar_container=@Progress bar
+progressbar_container_X=10
+progressbar_container_Y=10
+progressbar_container_width=600
+progressbar_container_height=22
+
+
+#Mandratory custom field: spacing between items
+progressbar_container_spacing=1
+
+#Do not set width to make it dynamically fit progress bar width
+progressbar_item=@Item in progress bar.
+progressbar_item_height=20
+progressbar_item_width=22
+progressbar_item_margin=2
+progressbar_item_background_color=#00ccff
+
+progressbar_answered_item=@Answered style
+progressbar_answered_item_background_color=#4bd3ff
+progressbar_answered_item_glow=true
+progressbar_answered_incorrect_item=@Answered style
+progressbar_answered_incorrect_item_background_color=#ff0000
+
+[--------Main Game Buttons {i.e. Continue, Start, Replay}------------]
+button_up=@Declaring default button
+button_up_gradient_top=#3787e0
+button_up_gradient_bottom=#04389e
+button_up_gloss=true
+button_up_shadow=true
+
+#Note Over & Pressed & states are inherited from Default
+
+button_over=@
+button_over_gradient_top=#3787e0
+button_over_gradient_bottom=#3787e0
+
+button_down=@
+button_down_gradient_top=#04389e
+button_down_gradient_bottom=#3787e0
+
+#Per button additional rule overrides. Usefull for customizing separate button position
+splash_continuebutton=@Button on splash screen
+splash_continuebutton_Y=470
+splash_continuebutton_X=260
+
+intro_continuebutton=@Button on introduction screen
+intro_continuebutton_Y=300
+intro_continuebutton_X=280
+
+question_continuebutton=@Button Continue after question answering
+question_continuebutton_X=415
+question_continuebutton_Y=435
+
+question_confirmbutton=@Button Confirm selection
+question_confirmbutton_X=420
+question_confirmbutton_Y=450
+
+results_replaybutton=@Button Replay on last screen
+results_replaybutton_X=260
+results_replaybutton_Y=425
+
+[------------------------Question Screen -----------------------]
+#Move question board down by pixels:
+margin_top_for_questions_screen=50
+
+#Move question feedback down by pixels(only for vertical options board):
+margin_top_for_questions_feedback=10
+
+#Non-mandatory. Question screen elements common styles(question board, answers box & question feedback box) width & margins only
+question_screen=@
+question_screen_width=699
+question_screen_marginLeft=5
+
+#Wrapper for questions block
+question_choose_wrapper=@
+question_choose_wrapper_X=343
+question_choose_wrapper_Y=126
+question_choose_wrapper_width=330
+
+
+#Box for question text. Dimensions from here are also applied to container for image
+question_box=@Question text box
+question_box_width=652
+question_box_height=355
+question_box_background_image=box.png
+question_box_padding=4
+question_box_text_color=black
+question_box_Y=90
+question_box_X=30
+
+
+#Box for question feedback text.
+question_feedback_box=@Question text box
+question_feedback_box_width=309
+question_feedback_box_height=286
+question_feedback_box_background_image=feedback.png
+question_feedback_box_padding=0
+question_feedback_box_text_color=#1f1f4b
+question_feedback_box_border=none
+question_feedback_box_shadow=false
+question_feedback_box_Y=124
+question_feedback_box_X=352
+
+
+[-----------------------Question Button Styles-----------------------]
+question_button_up=@Default question answer state
+question_button_up_gradient_top=#F1FFC0
+question_button_up_gradient_bottom=#F1FFC0
+question_button_up_text_color=#fff
+question_button_up_gloss=true
+question_button_up_shadow=true
+question_button_up_radius=30
+question_button_up_width=330
+question_button_up_height=60
+
+#Note Over & Pressed & Choosed states are inherited from Default
+
+question_button_over=@Mouse overed question answer state
+question_button_over_gradient_top=#AFFFCD
+question_button_over_gradient_bottom=#AFFFCD
+
+question_button_down=@Pressed question answer state
+question_button_down_gradient_bottom=#6DA18D
+question_button_down_gradient_top=#6DA18D
+
+question_button_selected=@State for selected option for multi-option questions
+question_button_selected_gradient_top=#6DA18D
+question_button_selected_gradient_bottom=#6DA18D
+
+
+#Question feedback header colors
+question_answer_correct_color=#248a2b
+question_answer_incorrect_color=#8a2424
+
+[------------eli custom config------------]
+game_background_gradient_radius=2
+eli_anim_button_enabled=false
+question_button_up_background_image=eli_btn.png
+question_button_over_background_image=eli_btn.png
+question_button_down_background_image=eli_btn.png
+question_button_selected_background_image=eli_btn.png
+question_button_up_border=0px solid transparent
+question_button_up_backgroundSize=fill
+question_button_up_backgroundRepeat=no-repeat
+question_button_over_border=0px solid transparent
+question_button_over_backgroundSize=fill
+question_button_over_backgroundRepeat=no-repeat
+question_button_down_border=0px solid transparent
+question_button_down_backgroundSize=fill
+question_button_down_backgroundRepeat=no-repeat
+question_button_selected_border=0px solid transparent
+question_button_selected_backgroundSize=fill
+question_button_selected_backgroundRepeat=no-repeat
+timer_box_text_color=rgba(0,0,0,0)
+
+
